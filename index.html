@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#0d0d0d">
+<title>buat Akar</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="index.css">
+</head>
+<body>
+
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="paw" viewBox="0 0 64 64">
+    <ellipse cx="32" cy="42" rx="14" ry="11"/>
+    <ellipse cx="13" cy="31" rx="5" ry="7" transform="rotate(-25 13 31)"/>
+    <ellipse cx="25" cy="17" rx="5.5" ry="8" transform="rotate(-8 25 17)"/>
+    <ellipse cx="39" cy="17" rx="5.5" ry="8" transform="rotate(8 39 17)"/>
+    <ellipse cx="51" cy="31" rx="5" ry="7" transform="rotate(25 51 31)"/>
+  </symbol>
+</svg>
+
+
+<div id="floaters" aria-hidden="true"></div>
+
+
+<audio id="bgMusic" loop preload="auto">
+  <source src="Coming Up Roses - Harry Styles Lirik Terjemahan Indonesia.mp3" type="audio/mpeg">
+</audio>
+
+
+<button class="music" id="musicBtn" onclick="toggleMusic()" aria-pressed="false" aria-label="Nyalakan atau matikan musik">
+  <i class="bars"><b></b><b></b><b></b></i>
+</button>
+
+
+<div class="dots" id="dots" aria-hidden="true">
+  <i class="on"></i><i></i><i></i><i></i><i></i>
+</div>
+
+
+<section class="page active" id="welcome">
+ <div class="bg-paw"></div>
+ <div class="card">
+  <div class="eyebrow">Dibuka yaaa </div>
+  <div class="dog">
+   <svg viewBox="0 0 180 150" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Kartun anjing hitam lucu">
+    <path class="ear-l" d="M48 51C20 15 8 43 25 89L54 102Z" fill="#090909" stroke="#aaa" stroke-width="2"/>
+    <path class="ear-r" d="M132 51C160 15 172 43 155 89L126 102Z" fill="#090909" stroke="#aaa" stroke-width="2"/>
+    <ellipse cx="90" cy="83" rx="59" ry="54" fill="#151515" stroke="#aaa" stroke-width="2"/>
+    <g class="eyes">
+      <ellipse cx="68" cy="78" rx="6" ry="8" fill="#fff"/><ellipse cx="112" cy="78" rx="6" ry="8" fill="#fff"/>
+      <circle cx="69" cy="80" r="2.5" fill="#111"/><circle cx="113" cy="80" r="2.5" fill="#111"/>
+    </g>
+    <ellipse cx="90" cy="99" rx="13" ry="9" fill="#ddd"/><ellipse cx="90" cy="95" rx="6" ry="4" fill="#111"/>
+    <path d="M90 99Q84 111 76 105M90 99Q96 111 104 105" fill="none" stroke="#111" stroke-width="2.5" stroke-linecap="round"/>
+    <circle cx="49" cy="97" r="7" fill="#777" opacity=".5"/><circle cx="131" cy="97" r="7" fill="#777" opacity=".5"/>
+    <path d="M70 132Q90 119 110 132" fill="none" stroke="#aaa" stroke-width="3" stroke-linecap="round"/>
+   </svg>
+  </div>
+  <div class="dog-caption"><svg class="paw-ico"><use href="#paw"/></svg>dari mentor terkece</div>
+  <h1>alooww akar</h1>
+  <p>Ada hal yang mau aku kasi tau nih.<br>ga dibaca durhaka sih</p>
+  <button class="btn" onclick="goTo('choice')">Open  →</button>
+ </div>
+ <div class="footer">dibuat subuh subuh</div>
+</section>
+
+
+<section class="page" id="choice">
+ <div class="bg-paw"></div>
+ <div class="card">
+  <div class="eyebrow">sebelum mulai</div>
+  <div class="dog dog-emoji" aria-hidden="true">🐕‍</div>
+  <h2> Stop panggil atun jir</h2>
+  <p>Diliat dlu nyakk.<br></p>
+  <button class="btn" onclick="goTo('video')">▶ Lihat supris</button>
+  <button class="btn outline" onclick="goTo('message')">✉ Baca pesannya</button>
+  <div class="mt-12"><button class="btn outline" onclick="goTo('thanks')">Langsung ke akhir →</button></div>
+ </div>
+ <div class="footer">TAKE YOUR TIME</div>
+</section>
+
+
+<!-- HALAMAN FOTO (dulu video) -->
+<section class="page" id="video">
+ <div class="bg-paw"></div>
+ <div class="card">
+  <div class="eyebrow">a little memory</div>
+  <h2>Something to see.</h2>
+  <p>Ada foto kecil yang ingin aku tunjukkan buat kamu.</p>
+
+  <figure class="photo-frame">
+   <!-- GANTI nama file di src dengan foto kamu -->
+   <img id="mainPhoto" src="StockCake-Sunset_over_ocean-1421873-standard.jpg" alt="Foto untuk Akar" loading="lazy">
+   <!-- GANTI atau hapus caption ini -->
+   <figcaption>The sunset is beautiful, isn't it?</figcaption>
+  </figure>
+
+  <button class="btn" onclick="goTo('message')">Lanjut →</button>
+  <button class="btn outline" onclick="goTo('choice')">Kembali</button>
+ </div>
+ <div class="footer">A SMALL MOMENT, JUST FOR YOU</div>
+</section>
+
+
+<section class="page" id="message">
+ <div class="bg-paw"></div>
+ <div class="card">
+  <div class="eyebrow">words from me</div>
+  <h2>Untuk Akar</h2>
+
+  
+  <div class="message">
+   <p class="line" style="--i:0">Haii, Akarr.</p>
+   <p class="line" style="--i:1">Kayanya dirimu taula ini pesan tentang apa, Tapi aku mau buat lagi hehe.</p>
+   <p class="line" style="--i:2">ya aku sebenernya mau habisin feeling untuk suka sama akar lewat gift ini sih, aneh juga chat sebiasa itu bisa jadi rasa suka mungkin karna interaksinya menurut aku nyenengin ajasi, ya tetep jadi orang ngeselin lah ya.</p>
+   <p class="line" style="--i:3">thanks akarrr</p>
+   <p class="line sign" style="--i:4">from mntorr</p>
+  </div>
+
+  <button class="btn" onclick="goTo('thanks')">Ada satu hal lagi →</button>
+  <button class="btn outline" onclick="goTo('video')">Kembali</button>
+ </div>
+ <div class="footer">SINCERELY, WITH CARE</div>
+</section>
+
+
+<section class="page" id="thanks">
+ <div class="bg-paw"></div>
+ <div class="card">
+  <div class="dog">
+   <svg viewBox="0 0 180 150" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Anjing hitam tersenyum">
+    <path class="ear-l" d="M48 51C20 15 8 43 25 89L54 102Z" fill="#090909" stroke="#aaa" stroke-width="2"/>
+    <path class="ear-r" d="M132 51C160 15 172 43 155 89L126 102Z" fill="#090909" stroke="#aaa" stroke-width="2"/>
+    <ellipse cx="90" cy="83" rx="59" ry="54" fill="#151515" stroke="#aaa" stroke-width="2"/>
+    <path d="M65 80Q72 89 79 80M101 80Q108 89 115 80" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round"/>
+    <ellipse cx="90" cy="99" rx="13" ry="9" fill="#ddd"/><ellipse cx="90" cy="95" rx="6" ry="4" fill="#111"/>
+    <path d="M90 99Q84 111 76 105M90 99Q96 111 104 105" fill="none" stroke="#111" stroke-width="2.5" stroke-linecap="round"/>
+   </svg>
+  </div>
+  <div class="eyebrow">the end, but not really</div>
+  <h1>Thank you, Akar.</h1>
+  <p>Terima kasih sudah meluangkan waktu untuk membuka halaman kecil ini.</p>
+  <p>Semoga ada sedikit senyum yang tertinggal setelah membacanya. Take care!</p>
+  <button class="btn outline" onclick="goTo('welcome')">↻ Buka lagi dari awal</button>
+ </div>
+ <div class="footer">yaa segitu jee</div>
+</section>
+
+<script>
+
+const order = ['welcome','choice','video','message','thanks'];
+const pages = document.querySelectorAll('.page');
+const dots  = document.querySelectorAll('#dots i');
+
+function goTo(id){
+  pages.forEach(p => p.classList.remove('active'));
+  document.getElementById(id).classList.add('active');
+
+  const idx = order.indexOf(id);
+  dots.forEach((d, i) => d.classList.toggle('on', i === idx));
+
+  window.scrollTo({top:0, behavior:'smooth'});
+}
+
+
+const music    = document.getElementById('bgMusic');
+const musicBtn = document.getElementById('musicBtn');
+let userPaused = false;
+
+music.volume = 0.7;
+
+function setMusicState(on){
+  musicBtn.classList.toggle('playing', on);
+  musicBtn.setAttribute('aria-pressed', on);
+}
+
+async function startMusic(){
+  try{
+    await music.play();
+    setMusicState(true);
+  }catch(err){
+    setMusicState(false);
+  }
+}
+
+function toggleMusic(){
+  if (music.paused){
+    userPaused = false;
+    startMusic();
+  } else {
+    userPaused = true;
+    music.pause();
+    setMusicState(false);
+  }
+}
+
+
+window.addEventListener('load', startMusic);
+
+['click','touchstart','keydown'].forEach(evt => {
+  document.addEventListener(evt, () => {
+    if (music.paused && !userPaused) startMusic();
+  }, {once:true});
+});
+
+
+(function makePaws(){
+  const box = document.getElementById('floaters');
+  const NS = 'http://www.w3.org/2000/svg';
+  for (let i = 0; i < 14; i++){
+    const svg = document.createElementNS(NS, 'svg');
+    const use = document.createElementNS(NS, 'use');
+    use.setAttribute('href', '#paw');
+    svg.appendChild(use);
+    const size = 18 + Math.random() * 26;
+    svg.setAttribute('width', size);
+    svg.setAttribute('height', size);
+    svg.style.left = Math.random() * 100 + '%';
+    svg.style.setProperty('--r', (Math.random() * 80 - 40) + 'deg');
+    svg.style.animationDuration = (16 + Math.random() * 14) + 's';
+    svg.style.animationDelay = (-Math.random() * 24) + 's';
+    box.appendChild(svg);
+  }
+})();
+</script>
+</body>
+</html>
